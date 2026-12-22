@@ -1,9 +1,27 @@
 # Nickolas Dowler
 
-HR technology strategist. I turn messy policies, approvals, and data into governed workflows people actually adopt.
+Forward-Deployed Engineer, HR at NVIDIA. I build AI tools for HR teams and help the people closest to the work build their own.
 
-By day I architect HR technology at NVIDIA — Workday, ServiceNow, Power Platform, and AI enablement at 40,000-employee scale. I write long-form, evidence-based analysis on AI in HR operations: what the research actually says, versus what the vendor deck claims.
+Views are my own.
 
-**What lives here:** working tools and frameworks that accompany my writing — starting with [the_automator](https://github.com/ndowler/the_automator), a feasibility-gated automation workflow builder — plus a couple of personal builds ([whale-board](https://github.com/ndowler/whale-board), [butter-buddy](https://github.com/ndowler/butter-buddy)), because diverse interests make better builders.
+### HR and AI
 
-**Find me:** [Writing](https://nickdowler.com/writing) · [LinkedIn](https://www.linkedin.com/in/nickolas-dowler) · [Speaking & advisory](https://nickdowler.com/contact)
+- [hr-pii-gate](https://github.com/ndowler/hr-pii-gate): checks an employee CSV before Claude sees it; a CLI and Claude Code hook
+- [agent-decision-ledger](https://github.com/ndowler/agent-decision-ledger): an append-only record linking an agent query, its human reviewer and the HR action that followed
+- [merit-allocator](https://github.com/ndowler/merit-allocator): splits merit and equity budgets within policy and explains every constraint, on synthetic data
+- [scales](https://github.com/ndowler/scales): the SCALES method for HR automation that keeps running, with worksheets, worked examples and a workshop guide
+- [the_automator](https://github.com/ndowler/the_automator): a Claude skill that takes a manual task to a working automation, and says no when the task isn't a fit
+
+### Agents and tools
+
+- [software-factory](https://github.com/ndowler/software-factory): a bash loop around Claude Code where a script decides what counts as done, and every run is recorded and scored
+- [kroger-shopping-kit](https://github.com/ndowler/kroger-shopping-kit): grocery shopping from Claude Desktop over MCP, built on [kroger-mcp](https://github.com/CupOfOwls/kroger-mcp)
+- [video-notes-kit](https://github.com/ndowler/video-notes-kit): YouTube transcripts as searchable Markdown notes
+
+### For fun
+
+- [butter-buddy](https://github.com/ndowler/butter-buddy): a desk robot with a fully local voice AI
+- [whale-board](https://github.com/ndowler/whale-board): a wall display of whales in the Salish Sea right now
+- [magicgraph](https://github.com/ndowler/magicgraph): a Commander deck builder on a card knowledge graph
+
+[Website](https://nickdowler.com) · [Writing](https://nickdowler.com/writing/) · [LinkedIn](https://www.linkedin.com/in/nickolas-dowler) · [Contact](https://nickdowler.com/contact/)
