@@ -9,6 +9,7 @@ Views are my own.
 - [hr-pii-gate](https://github.com/ndowler/hr-pii-gate): checks an employee CSV before Claude sees it; a CLI and Claude Code hook
 - [agent-decision-ledger](https://github.com/ndowler/agent-decision-ledger): an append-only record linking an agent query, its human reviewer and the HR action that followed
 - [merit-allocator](https://github.com/ndowler/merit-allocator): splits merit and equity budgets within policy and explains every constraint, on synthetic data
+- [fairrange](https://github.com/ndowler/fairrange): a demo that documents how a posting's salary range was set, with a pay-transparency checklist; the wage data is made up
 - [scales](https://github.com/ndowler/scales): the SCALES method for HR automation that keeps running, with worksheets, worked examples and a workshop guide
 - [the_automator](https://github.com/ndowler/the_automator): a Claude skill that takes a manual task to a working automation, and says no when the task isn't a fit
 
